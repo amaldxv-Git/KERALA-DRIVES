@@ -61,8 +61,12 @@ You may encounter bugs, performance issues and incomplete features. Feedback and
 
 Try the beta, report bugs and share your suggestions.
 
-For Download And new updates:
-https://github.com/amaldxv-Git/KERALA-DRIVES/releases/tag/Game
+For Download :
+👉🏻https://github.com/amaldxv-Git/KERALA-DRIVES/releases/tag/Game👈🏻
+
+For new Updates🤖:
+👉🏻https://t.me/Amx_studio👈🏻
+
 
 Every bit of feedback helps this independent project grow.
 
